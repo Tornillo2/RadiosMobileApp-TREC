@@ -75,19 +75,12 @@ Aplicació mòbil nativa per a **Android** centrada en la reproducció d'àudio 
 
 
 | Àmbit | Eines i tecnologies utilitzades |
-
 | :--- | :--- |
-
 | **Llenguatge i IDE** | Java, Android Studio, Gradle (Groovy DSL), `minSdk` API 23 (Android 6.0) |
-
 | **Arquitectura** | Patró **MVVM** (*Model-View-ViewModel*) amb estructura modular |
-
 | **Interfície (UI)** | XML, Material Design 3, `CoordinatorLayout`, `BottomSheetBehavior`, `ShimmerFrameLayout` |
-
 | **Àudio i connectivitat** | ExoPlayer, `MediaLibrarySession`, Google Cast, Android Auto, Bluetooth |
-
 | **Xarxa i dades** | OkHttp (`OkHttpClient`), JSON, feeds RSS, API REST pròpia |
-
 | **Estabilitat** | Firebase Crashlytics i Firebase Analytics |
 
 
@@ -105,45 +98,25 @@ Aplicació mòbil nativa per a **Android** centrada en la reproducció d'àudio 
 app/
 
 ├── manifests/
-
 │   └── AndroidManifest.xml
-
 ├── java/com/mobile/radiosmobile/
-
 │   ├── Activities/      # Activitats principals i pantalles secundàries
-
 │   ├── Adapter/         # Adaptadors per a RecyclerView i llistes
-
 │   ├── Api/             # Connexió i gestió de peticions a l'API
-
 │   ├── Components/      # Components visuals personalitzats
-
 │   ├── Fragments/       # Vistes basades en Fragments (Inici, Biblioteca, Pòdcasts...)
-
 │   ├── Preferences/     # Gestió de preferències i configuració
-
 │   ├── Reciever/        # Receptors d'esdeveniments del sistema
-
 │   ├── Android_Auto/    # Integració amb Android Auto
-
 │   └── Services/        # Serveis en segon pla (ExoplayerService, BluetoothMonitorService...)
-
 ├── res/
-
 │   ├── anim/            # Animacions
-
 │   ├── drawable/        # Icones, imatges i recursos gràfics
-
 │   ├── layout/          # Dissenys XML de pantalles i elements
-
 │   ├── values/          # colors.xml, strings.xml, themes.xml
-
 │   ├── menu/            # Menús de navegació i accions
-
 │   ├── xml/             # Configuracions XML addicionals
-
 │   └── font/            # Tipografies personalitzades
-
 └── build.gradle         # Configuració Gradle (Project i Module: app)
 
 ```
@@ -163,19 +136,12 @@ S'ha desenvolupat una API REST pròpia protegida mitjançant token d'autenticaci
 
 
 | Mètode | Endpoint | Descripció |
-
 | :--- | :--- | :--- |
-
 | `GET` | `/api/getHome` | Retorna l'estructura JSON dinàmica de la pantalla d'inici (`slide`, `radios`, `podcasts`, `image`, `list`). |
-
 | `GET` | `/api/getMusic?url={url}` | Retorna el recurs d'àudio sol·licitat. |
-
 | `GET` | `/api/getImage?url={url}` | Retorna la imatge sol·licitada. |
-
 | `GET` | `/api/rss-to-json?url={url}` | Converteix el feed RSS d'un pòdcast a format JSON. |
-
 | `GET` | `/api/getPodcastIvoox?id={id}` | Retorna les dades d'un pòdcast d'Ivoox. |
-
 | `GET` | `/api/version` | Consulta la darrera versió disponible, notes, URL de descàrrega de l'APK i si l'actualització és obligatòria. |
 
 
@@ -185,17 +151,3 @@ Codis d'estat gestionats: `200 OK`, `400` (token absent o incorrecte), `404` (co
 
 
 ---
-
-
-
-## Configuració i posada en marxa
-
-
-
-1. Clonar el repositori i obrir-lo amb **Android Studio**.
-
-2. Afegir el fitxer `google-services.json` dins del directori `app/` per habilitar **Firebase**.
-
-3. Configurar la URL base i la clau d'accés (`api_key`) de l'API al projecte.
-
-4. Sincronitzar **Gradle** i executar l'aplicació en un dispositiu Android (API 23 o superior), emulador o mitjançant *Android Auto Desktop Head Unit*.
