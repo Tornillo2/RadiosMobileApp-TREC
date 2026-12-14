@@ -76,7 +76,7 @@ Aplicació mòbil nativa per a **Android** centrada en la reproducció d'àudio 
 
 | Àmbit | Eines i tecnologies utilitzades |
 | :--- | :--- |
-| **Llenguatge i IDE** | Java, Android Studio, Gradle (Groovy DSL), `minSdk` API 23 (Android 6.0) |
+| **Llenguatge i IDE** | Java, Android Studio, Gradle (Groovy DSL), `minSdk` API 24 (Android 7.0) |
 | **Arquitectura** | Patró **MVVM** (*Model-View-ViewModel*) amb estructura modular |
 | **Interfície (UI)** | XML, Material Design 3, `CoordinatorLayout`, `BottomSheetBehavior`, `ShimmerFrameLayout` |
 | **Àudio i connectivitat** | ExoPlayer, `MediaLibrarySession`, Google Cast, Android Auto, Bluetooth |
