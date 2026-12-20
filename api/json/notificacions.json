@@ -1,0 +1,16 @@
+[
+  {
+    "inici": 21,
+    "fi": 22,
+    "name": "",
+    "days": [2, 3, 4, 5, 6],
+    "type": "image",
+    "name_text": "",
+    "url": "url_image",
+    "url_audio": "",
+    "url_image_station": "",
+    "type_station": "radio",
+    "name_station": "",
+    "epg_station": ""
+  }
+]

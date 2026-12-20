@@ -1,0 +1,57 @@
+[
+  {
+    "type": "slide",
+    "json": [
+      {
+        "name": "name_banner",
+        "image": "image_banner"
+      }
+    ]
+  },
+  {
+    "type": "radios",
+    "json": [
+      {
+        "nom": "name_radio",
+        "url_logo": "url_logo",
+        "url_musica": "url_audio",
+        "url_epg": "url_epg"
+      }
+    ]
+  },
+  {
+    "type": "podcasts",
+    "name": "name_podcast",
+    "json": [
+      {
+        "name_podcast": "",
+        "image_podcast": "",
+        "type_podcast": "",
+        "url_podcast": ""
+      }
+    ]
+  },
+  {
+    "type": "image",
+    "url": "url_image",
+    "url_audio": "",
+    "url_image_station": "",
+    "type_station": "",
+    "name_station": "",
+    "epg_station": ""
+  },
+  {
+    "type": "list",
+    "name": "name_list",
+    "numbers": true/false, //with numbers or not
+    "json": [
+      {
+        "name": "",
+        "url": "",
+        "type": "",
+        "image": "",
+        "new": true/false
+      }
+    ]
+  }
+]
