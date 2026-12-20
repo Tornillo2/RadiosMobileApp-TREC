@@ -1,0 +1,26 @@
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <com.mobile.radiosmobile.Preferences.PreferenceLayout
+        android:layout="@layout/login_preference_layout"
+        android:selectable="false"
+        app:isPreferenceVisible="true" />
+    <Preference
+        android:title="Inicia sessió"
+        android:key="log"
+        android:icon="@drawable/baseline_login_24" />
+    <Preference
+        android:title="Configuració"
+        android:key="config"
+        android:summary="Notificacions, reproducció"
+        android:icon="@drawable/ic_baseline_settings_24"
+        />
+    <Preference
+        android:title="Quant a"
+        android:key="about"
+        android:icon="@drawable/outline_info_24"
+        />
+
+
+
+</PreferenceScreen>

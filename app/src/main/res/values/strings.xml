@@ -1,0 +1,62 @@
+<resources>
+    <string name="app_name">Ràdios Mobile</string>
+    <string name="title_podcasts">Podcasts</string>
+    <string name="title_radios">Radios</string>
+    <string name="title_configuracio">Configuració</string>
+    <string name="title_favorit">Preferits</string>
+    <string name="title_activity_settings">SettingsActivity</string>
+
+    <!-- Preference Titles -->
+    <string name="messages_header">Messages</string>
+    <string name="sync_header">Sync</string>
+
+    <!-- Messages Preferences -->
+    <string name="signature_title">Your signature</string>
+    <string name="reply_title">Default reply action</string>
+
+    <!-- Sync Preferences -->
+    <string name="sync_title">Sync email periodically</string>
+    <string name="attachment_title">Download incoming attachments</string>
+    <string name="attachment_summary_on">Automatically download attachments for incoming emails
+    </string>
+    <string name="id_cast">CC1AD845</string>
+    <string name="attachment_summary_off">Only download attachments when manually requested</string>
+
+    <string name="previous">Endarrere</string>
+    <string name="next">Endavant</string>
+    <string name="pause">Pause</string>
+    <string name="play">Play</string>
+
+
+    <string name="alert_dialog_cancel">Cancel·lar</string>
+    <string name="alert_dialog_ok">Acceptar</string>
+    <string name="download_new_version_title">Hi ha una nova versió!</string>
+    <string name="download_yes">Descarrega</string>
+    <string name="download_no">Cancel·lar</string>
+    <string name="download_your_version_message">La teva versió</string>
+    <string name="download_latest_version_message">Ultima versió</string>
+
+
+    <string name="downloading">Downloading...</string>
+    <string name="title_file_download">APK is downloading</string>
+    <string name="storage_access_required">Storage access is required to downloading the file.</string>
+    <string name="storage_permission_denied">Storage permission request was denied.</string>
+    <string name="ok">OK</string>
+    <string name="title_activity_error_server">ErrorServer</string>
+    <string name="dummy_button">Dummy Button</string>
+    <string name="dummy_content">DUMMY\nCONTENT</string>
+    <string name="title_inici">Inici</string>
+    <string name="title_llibreria">Llibreria</string>
+    <string name="title_mes">Més</string>
+    <string name="title_reproduint">Reproduint ara</string>
+
+    <string name="res">4</string>
+
+
+    <string name="label_stop">Stop</string>
+    <string name="label_pause">Pause</string>
+    <string name="label_play">Play</string>
+    <string name="label_play_pause">Play and pause toggle</string>
+    <string name="label_previous">Previous track</string>
+    <string name="label_next">Next track</string>
+</resources>

@@ -1,0 +1,28 @@
+package com.mobile.radiosmobile.Adapter;
+
+public class Novetats {
+    public Novetats(String name,  String iamtge) {
+        this.name = name;
+        this.imatge = iamtge;
+    }
+    private String name;
+    private String imatge;
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+
+    public String getImatge() {
+        return imatge;
+    }
+
+    public void setImatge(String imatge) {
+        this.imatge = imatge;
+    }
+
+}

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_radios"
+        android:icon="@drawable/home"
+        android:title="@string/title_inici"
+        android:orderInCategory="0"/>
+    <item
+        android:id="@+id/navigation_podcasts"
+        android:icon="@drawable/llibreria"
+        android:title="@string/title_llibreria"
+        android:orderInCategory="1"/>
+    <item
+        android:id="@+id/navigation_configuracio"
+        android:icon="@drawable/mes"
+        android:title="@string/title_mes"
+        android:orderInCategory="3"/>
+</menu>

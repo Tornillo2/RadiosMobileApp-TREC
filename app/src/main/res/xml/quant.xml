@@ -1,0 +1,42 @@
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <Preference
+
+        android:summary=" © 2023 - 2026 Radios Mobile"
+        android:title="Ràdios Mobile"
+        app:selectable="false"
+        android:icon="@drawable/tune"/>
+
+    <Preference
+
+        android:key="version"
+        android:summary=""
+        android:icon="@drawable/baseline_info_24"
+        android:title="Versió"
+        app:selectable="false" />
+    <Preference
+
+        android:title="Anar a la pàgina web"
+        android:key="web"
+        android:icon="@drawable/baseline_open_in_new_24"
+        android:summary="" />
+
+    <Preference
+
+        android:title="Veure el tauler d'estat"
+        android:key="comprovar_estat"
+        android:icon="@drawable/baseline_open_in_new_24"
+        android:summary="" />
+
+    <Preference
+
+        android:icon="@drawable/baseline_person_24"
+        android:summary="Amb molt d'amor i dedicació"
+        android:title="Creada per Arnau Lacambra Brunet"
+        app:selectable="false"
+        app:shouldDisableView="false"
+        app:singleLineTitle="false" />
+
+
+</PreferenceScreen>

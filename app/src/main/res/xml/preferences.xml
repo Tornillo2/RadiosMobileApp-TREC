@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:asp="http://schemas.android.com/tools">
+    <PreferenceCategory
+        android:icon="@drawable/ic_baseline_notifications_24"
+        android:title="Notificacions"
+        >
+
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="notification"
+            android:title="Rebre notificacions push" />
+        <SwitchPreferenceCompat
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:defaultValue="true"
+            android:key="notification_podcast"
+            android:title="Rebre alertes de podcasts" />
+    </PreferenceCategory>
+    <PreferenceCategory
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:icon="@drawable/baseline_autorenew_24"
+        android:title="Procesos automàtics (inici aplicació)">
+
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="automatic_podcasts"
+            android:title="Reproducció automàtica" />
+        <ListPreference
+            android:defaultValue="1"
+            android:entries="@array/auto"
+            android:entryValues="@array/auto1"
+            android:key="llista_automatic"
+            android:title="Seleccionar prioritat reproducció" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Procesos automàtics (al connectar bluetooth)" app:icon="@drawable/baseline_autorenew_24" >
+
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="automatic_bluetooth"
+            android:title="Reproducció automàtica" />
+        <ListPreference
+            android:defaultValue="1"
+            android:entries="@array/auto"
+            android:entryValues="@array/auto1"
+            android:key="llista_automatic_bluetooth"
+            android:title="Seleccionar prioritat reproducció" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:title="Reproducció"
+        app:icon="@drawable/music_note">
+        <com.mobile.radiosmobile.Preferences.MaterialSliderPreference
+            android:key="volume"
+            android:title="Volum de la reproducció"
+            android:summary="Controla el volum de la reproducció"
+            android:defaultValue="100"
+            />
+    </PreferenceCategory>
+
+</PreferenceScreen>
