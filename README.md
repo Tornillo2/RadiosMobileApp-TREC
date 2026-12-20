@@ -96,7 +96,6 @@ Aplicació mòbil nativa per a **Android** centrada en la reproducció d'àudio 
 ```text
 
 app/
-
 ├── manifests/
 │   └── AndroidManifest.xml
 ├── java/com/mobile/radiosmobile/
@@ -118,6 +117,8 @@ app/
 │   ├── xml/             # Configuracions XML addicionals
 │   └── font/            # Tipografies personalitzades
 └── build.gradle         # Configuració Gradle (Project i Module: app)
+
+api/                     # API de l'aplicació
 
 ```
 
